@@ -1,0 +1,99 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: Arial, sans-serif;
+    background: linear-gradient(90deg, #07aeea 0.000%, #0329ff 100.000%);
+}
+
+main{
+    width: 90%;
+    margin: 20px auto;
+}
+
+section{
+    display: flex;
+    flex-direction: column;
+}
+
+.parte-1, .parte-2{
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 20px;
+}
+
+.panel-1, .panel-2, .panel{
+    width: 48%;
+    background-color: rgb(46, 224, 210);
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0px 0px 8px blue;
+}
+
+.panel-2{
+    display: none;
+}
+
+form div{
+    margin-bottom: 10px;
+}
+
+input{
+    width: 100%;
+    padding: 8px;
+}
+
+.boton{
+    text-align: center;
+}
+
+.botones{
+    display: flex;
+    justify-content: space-around;
+}
+
+.btn{
+    padding: 10px 15px;
+    background-color: rgb(29, 158, 190);
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.btn:hover{
+    background-color: rgb(21, 112, 134);
+}
+
+.jugador{
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+.opciones{
+    text-align: center;
+}
+
+.opciones button{
+    padding: 10px;
+    margin: 5px;
+    font-size: 16px;
+}
+
+.imagenes{
+    text-align: center;
+    margin: 15px 0;
+}
+
+.imagenes img{
+    width: 300px;
+    height: 200px;
+    border-radius: 10px;
+    background-color: #f9f9f9;
+}
+#imgPC{
+    transform: rotateY(180deg);
+}
